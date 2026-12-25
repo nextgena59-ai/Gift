@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Yamini ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+ font-family:Poppins,sans-serif;
+ background:linear-gradient(135deg,#fff0f5,#fce1ed,#f3e5f5);
+ color:#79475d;
+ overflow-x:hidden;
+}
+
+section{
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+ padding:30px 20px;
+ text-align:center;
+}
+
+h1,h2{
+ font-family:'Playfair Display',serif;
+}
+
+h1{
+ font-size:clamp(45px,10vw,75px);
+ color:#d45d91;
+ margin:20px 0;
+}
+
+h2{
+ font-size:38px;
+ color:#c65c88;
+ margin-bottom:20px;
+}
+
+p{
+ line-height:1.9;
+ max-width:550px;
+}
+
+.card{
+ background:#ffffffb8;
+ backdrop-filter:blur(15px);
+ border:1px solid white;
+ border-radius:30px;
+ padding:35px 25px;
+ max-width:600px;
+ width:100%;
+ box-shadow:0 15px 50px #d48ba533;
+}
+
+button{
+ background:linear-gradient(120deg,#ed91b5,#bd82c8);
+ border:none;
+ color:white;
+ padding:15px 28px;
+ border-radius:30px;
+ font-size:15px;
+ margin-top:25px;
+ cursor:pointer;
+}
+
+button:active{transform:scale(.96)}
+
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
+ max-width:650px;
+ margin-top:30px;
+}
+
+.gallery img{
+ width:100%;
+ height:220px;
+ object-fit:cover;
+ border-radius:18px;
+ border:5px solid white;
+ box-shadow:0 8px 20px #9d547522;
+}
+
+.letter{
+ font-family:'Playfair Display',serif;
+ font-size:19px;
+ line-height:2;
+ text-align:left;
+}
+
+.gift{
+ font-size:85px;
+ cursor:pointer;
+ animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+ 50%{transform:translateY(-15px)}
+}
+
+#secret{
+ display:none;
+ margin-top:25px;
+ animation:fade 1s;
+}
+
+@keyframes fade{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.heart{
+ position:fixed;
+ bottom:-30px;
+ animation:float 7s linear infinite;
+ pointer-events:none;
+}
+
+@keyframes float{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+footer{
+ padding:30px;
+ text-align:center;
+ color:#b36b8c;
+}
+</style>
+</head>
+
+<body>
+
+<section>
+ <div class="card">
+  <div style="font-size:45px">🌷✨🌷</div>
+  <p> A LITTLE SURPRISE FOR SOMEONE SPECIAL </p>
+  <h1>Yamini ❤️</h1>
+  <p>
+   Some people make the world more beautiful
+   just by being in it.
+   This little website is made especially for you.
+  </p>
+  <button onclick="goTo('memories')">
+   Open Your Surprise 💗
+  </button>
+ </div>
+</section>
+
+<section id="memories">
+ <p>OUR LITTLE WORLD</p>
+ <h2>Beautiful Memories 🌸</h2>
+ <p>
+  Every little moment can become a beautiful memory.
+  Here are some moments I'd love to remember.
+ </p>
+
+ <div class="gallery">
+  <!-- Replace these image links with your photo links -->
+  <img src="https://placehold.co/400x500/f8dce7/9a6078?text=Your+Photo+1">
+  <img src="https://placehold.co/400x500/eee3f5/9a6078?text=Your+Photo+2">
+  <img src="https://placehold.co/400x500/f9e9df/9a6078?text=Your+Photo+3">
+  <img src="https://placehold.co/400x500/f7dce8/9a6078?text=Your+Photo+4">
+ </div>
+
+ <button onclick="goTo('letter')">
+  Read My Letter 💌
+ </button>
+</section>
+
+<section id="letter">
+ <div class="card">
+  <p>A LETTER FOR YOU</p>
+  <h2>Dear Yamini,</h2>
+
+  <div class="letter">
+   I wanted to create something special for you.
+
+   Sometimes words aren't enough to explain
+   how much someone can mean.
+
+   Thank you for all the little moments,
+   the conversations, the smiles and
+   the happiness you bring.
+
+   I hope this little surprise makes
+   your day a little brighter.
+
+   Never stop smiling and never stop
+   being the wonderful person you are.
+
+   You deserve all the happiness
+   in the world. ❤️
+  </div>
+
+  <p style="text-align:right;margin-top:20px">
+   With lots of care 🌷
+  </p>
+ </div>
+
+ <button onclick="goTo('surprise')">
+  One Last Surprise 🎁
+ </button>
+</section>
+
+<section id="surprise">
+ <div class="card">
+  <p>WAIT... THERE IS SOMETHING MORE</p>
+  <h2>For You 💝</h2>
+
+  <div class="gift" onclick="openGift()">
+   🎁
+  </div>
+
+  <p>Tap the gift to open it!</p>
+
+  <div id="secret">
+   <h2>Surprise! 💗</h2>
+   <p>
+    Yamini, this website is small,
+    but the effort behind it is special.
+
+    I hope you keep smiling,
+    keep dreaming and always remember
+    that you are appreciated. 🌸
+   </p>
+   <h1 style="font-size:40px">You Are Special ❤️</h1>
+  </div>
+ </div>
+</section>
+
+<footer>
+ Made with love and care ❤️
+ <br> Especially for Yamini 🌷
+</footer>
+
+<script>
+function goTo(id){
+ document.getElementById(id).scrollIntoView({
+  behavior:'smooth'
+ });
+}
+
+function openGift(){
+ document.getElementById('secret').style.display='block';
+ document.querySelector('.gift').innerHTML='💝';
+}
+
+const flowers=['🌸','💗','🌷','✨','♡'];
+
+setInterval(()=>{
+ const el=document.createElement('div');
+ el.className='heart';
+ el.innerHTML=flowers[Math.floor(Math.random()*flowers.length)];
+ el.style.left=Math.random()*100+'vw';
+ el.style.fontSize=(15+Math.random()*20)+'px';
+ el.style.animationDuration=(5+Math.random()*5)+'s';
+ document.body.appendChild(el);
+
+ setTimeout(()=>el.remove(),10000);
+},700);
+</script>
+
+</body>
+</html>
